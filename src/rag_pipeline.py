@@ -22,7 +22,9 @@ class RegulatoryRAGPipeline:
         self.persist_dir.mkdir(parents=True, exist_ok=True)
 
         self.embed_fn = embedding_functions.SentenceTransformerEmbeddingFunction(
-            model_name=embedding_model
+            model_name=embedding_model,
+            device="cpu",
+            local_files_only=True,
         )
         self.client = chromadb.PersistentClient(path=str(self.persist_dir))
         self.collection = self.client.get_or_create_collection(

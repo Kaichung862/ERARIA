@@ -4,3 +4,9 @@ __pycache__/
 .DS_Store
 .ipynb_checkpoints/
 .virtual_documents/
+.DS_Store
+.ipynb_checkpoints/
+.virtual_documents/
+data/chroma_db/
+data/sec_cache/
+*.html
