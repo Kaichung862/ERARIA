@@ -10,3 +10,4 @@ __pycache__/
 data/chroma_db/
 data/sec_cache/
 *.html
+*.mp4
